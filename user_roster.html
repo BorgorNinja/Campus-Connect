@@ -49,8 +49,107 @@
                             </div>
                         </div>
                     </header>
+
+                    <section class="content-body">
+                        <div class="user-management-header">
+                            <h1>User Management</h1>
+                        </div>
+                    
+                        <div class="roster-section">
+                            <div class="roster-controls">
+                                <div class="search-box">
+                                    <input type="text" id="studentSearch" placeholder="Search by Name, or Email..." class="search-input">
+                                </div>
+                                <div class="toggle-group">
+                                    <button class="toggle-btn active">Students</button>
+                                </div>
+                                <button class="add-btn roster-add">+ Add Student</button>
+                            </div>
+                        
+                            <div class="card roster-card">
+                                <table class="provisioning-table roster-table">
+                                    <thead class="purple-thead">
+                                        <tr>
+                                            <th>Student ID</th>
+                                            <th>Name</th>
+                                            <th>Program</th>
+                                            <th>Email</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>2023001</td>
+                                            <td>Ana Dela Cruz</td>
+                                            <td>BS Computer Science</td>
+                                            <td>ana.cruz@university.edu</td>
+                                            <td>Active</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2023002</td>
+                                            <td>Mark Reyes</td>
+                                            <td>BS Psychology</td>
+                                            <td>mark.reyes@university.edu</td>
+                                            <td class="status-inactive">Inactive</td>
+                                        </tr>
+                                        <tr>
+                                            <td>2023003</td>
+                                            <td>Julia Santos</td>
+                                            <td>BS Information Technology</td>
+                                            <td>julia.santos@university.edu</td>
+                                            <td>Active</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    
+                        <div class="roster-section">
+                            <div class="roster-controls">
+                                <div class="search-box">
+
+                                    <input type="text" id="facultySearch" placeholder="Search by Name, or Email..." class="search-input">
+
+                                </div>
+                                <div class="toggle-group">
+                                    <button class="toggle-btn active">Faculty</button>
+                                </div>
+                                <button class="add-btn roster-add">+ Add Faculty</button>
+                            </div>
+                        
+                            <div class="card roster-card">
+                                <table class="provisioning-table roster-table">
+                                    <thead class="purple-thead">
+                                        <tr>
+                                            <th>Faculty ID</th>
+                                            <th>Name</th>
+                                            <th>Department</th>
+                                            <th>Email</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>F001</td>
+                                            <td>Dr. Leo Mendoza</td>
+                                            <td>Computer Science</td>
+                                            <td>leo.mendoza@university.edu</td>
+                                            <td>Active</td>
+                                        </tr>
+                                        <tr>
+                                            <td>F002</td>
+                                            <td>Prof. Mia Torres</td>
+                                            <td>Psychology</td>
+                                            <td>mia.torres@university.edu</td>
+                                            <td class="status-on-leave">On Leave</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </section>
                 </main>
         </div>
-        
+        <script src="roster.js"></script>
     </body>
 </html>

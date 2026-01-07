@@ -50,8 +50,99 @@
                             </div>
                         </div>
                     </header>
+
+                    <section class="content-body">
+                <h1>Audit & Oversight</h1>
+                <p>Monitor system activity and temporarily access courses for support.</p>
+
+                <div class="audit-stats-grid">
+                    <div class="card audit-stat-card">
+                        <p>Total Audits This Month</p>
+                        <h2>47</h2>
+                    </div>
+                    <div class="card audit-stat-card">
+                        <p>Active Admin Sessions</p>
+                        <h2>3</h2>
+                    </div>
+                    <div class="card audit-stat-card">
+                        <p>Courses Accessed</p>
+                        <h2>12</h2>
+                    </div>
+                </div>
+            
+                <div class="card table-container">
+                    <table class="provisioning-table">
+                        <thead>
+                            <tr>
+                                <th>Course</th>
+                                <th>Instructor</th>
+                                <th>Student</th>
+                                <th>Last Access</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>CS101 - Section A</td>
+                                <td>Dr. Robert Smith</td>
+                                <td>45</td>
+                                <td>2 hours ago</td>
+                                <td><button class="access-btn">Access</button></td>
+                            </tr>
+                            <tr>
+                                <td>MATH201 - Section B</td>
+                                <td>Dr. David Brown</td>
+                                <td>40</td>
+                                <td>5 hours ago</td>
+                                <td><button class="access-btn">Access</button></td>
+                            </tr>
+                            <tr>
+                                <td>PHYS301</td>
+                                <td>Prof. Lisa Anderson</td>
+                                <td>40</td>
+                                <td>5 hours ago</td>
+                                <td><button class="access-btn">Access</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            
+                <div class="card table-container">
+                    <div class="card-header-actions">
+                        <h4>Audit Log</h4>
+                        <button class="export-btn">⬇ Export Log</button>
+                    </div>
+                    <table class="provisioning-table log-table">
+                        <thead>
+                            <tr>
+                                <th>Date & Time</th>
+                                <th>Administrator</th>
+                                <th>Action</th>
+                                <th>Target</th>
+                                <th>Type</th>
+                            </tr>
+                        </thead>
+                        <tbody id="auditLogBody">
+                            <tr>
+                                <td>Nov 21, 2025 10:30 AM</td>
+                                <td>Admin User</td>
+                                <td>Accessed Course</td>
+                                <td>CS101 - Section A</td>
+                                <td><span class="badge badge-access">Course Access</span></td>
+                            </tr>
+                            <tr>
+                                <td>Nov 21, 2025 09:15 AM</td>
+                                <td>Admin User</td>
+                                <td>Modified Settings</td>
+                                <td>Grading Scale</td>
+                                <td><span class="badge badge-config">Configuration</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
                 </main>
         </div>
-        
+        <script src="audit.js"></script>
     </body>
 </html>

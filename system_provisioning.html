@@ -57,7 +57,7 @@
                     <div class="card provisioning-card">
                         <div class="card-header-actions">
                             <div class="search-container">
-                                <input type="text" placeholder="Search Courses or Academic terms..." class="search-input">
+                                <input type="text" id="courseSearch" placeholder="Search Courses..." class="search-input">
                             </div>
                             <button class="add-btn">+ Add Courses</button>
                         </div>
@@ -114,6 +114,35 @@
                     </div>
                 </section>
                         </main>
+
+                    <div id="courseModal" class="modal">
+                        <div class="modal-content card">
+                            <div class="modal-header">
+                                <h3>Add New Course</h3>
+                                <span class="close-modal">&times;</span>
+                            </div>
+                            <form id="courseForm">
+                                <div class="form-group">
+                                    <label>Course ID</label>
+                                    <input type="text" id="courseId" placeholder="e.g. CS1001" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Course Name</label>
+                                    <input type="text" id="courseName" placeholder="e.g. Rizal Life and Works" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Semester</label>
+                                    <input type="text" id="semester" placeholder="e.g. 2025-2026" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Classes</label>
+                                    <input type="number" id="classes" placeholder="e.g. 3" required>
+                                </div>
+                                <button type="submit" class="add-btn" style="width: 100%; margin-left: 0;">Save Course</button>
+                            </form>
+                        </div>
+                    </div>
+                    <script src="provisioning.js"></script>
                 </div>
 
     </body>
