@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    
+    <link rel="stylesheet" href="css/course.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">  
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* Ensure cards look correct inside link */
+        .course-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="student_dashboard.html">
+                            <i class="fa-solid fa-gauge"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="courses.html">
+                            <i class="fa-solid fa-book"></i>
+                            <span>Courses</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="messages.html">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Messages</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="announcement.html">
+                            <i class="fa-solid fa-bullhorn"></i>
+                            <span>Announcement</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="logout">Logout</div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-nav">
+                <div class="user-profile">
+                    <div class="user-info">
+                        <p class="name">Rafael Rodelas</p>
+                        <p class="role">view profile</p>
+                    </div>
+                    <img src="images/head.png" class="avatar" alt="User">
+                </div>
+            </header>
+
+            <!-- Entire course grid wrapped in one href -->
+            <div class="course-container">
+                <a href="courseContent.html" class="course-link">
+                    <div class="grid">
+                        <!-- Card 1 -->
+                        <div class="card">
+                            <div class="card-header blue">
+                                <span>DCIT 60A</span>
+                                <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="Profile">
+                                <span class="menu">&#8942;</span>
+                            </div>
+                            <div class="card-body">
+                                <h3>Rafael Rodelas</h3>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="card">
+                            <div class="card-header green">
+                                <span>ITEC 80A</span>
+                                <img src="https://randomuser.me/api/portraits/men/2.jpg" alt="Profile">
+                                <span class="menu">&#8942;</span>
+                            </div>
+                            <div class="card-body">
+                                <h3>Michael Cruz</h3>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="card">
+                            <div class="card-header purple">
+                                <span>COMP1</span>
+                                <img src="https://randomuser.me/api/portraits/women/3.jpg" alt="Profile">
+                                <span class="menu">&#8942;</span>
+                            </div>
+                            <div class="card-body">
+                                <h3>Sophia Reyes</h3>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="card">
+                            <div class="card-header yellow">
+                                <span>COMPROG2</span>
+                                <img src="https://randomuser.me/api/portraits/men/4.jpg" alt="Profile">
+                                <span class="menu">&#8942;</span>
+                            </div>
+                            <div class="card-body">
+                                <h3>Joshua Tan</h3>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="card">
+                            <div class="card-header red">
+                                <span>WEBDEV</span>
+                                <img src="https://randomuser.me/api/portraits/women/5.jpg" alt="Profile">
+                                <span class="menu">&#8942;</span>
+                            </div>
+                            <div class="card-body">
+                                <h3>Isabella Santos</h3>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 6 -->
+                        <div class="card">
+                            <div class="card-header blue">
+                                <span>DCIT 61B</span>
+                                <img src="https://randomuser.me/api/portraits/men/6.jpg" alt="Profile">
+                                <span class="menu">&#8942;</span>
+                            </div>
+                            <div class="card-body">
+                                <h3>Anthony Gomez</h3>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 7 -->
+                        <div class="card">
+                            <div class="card-header green">
+                                <span>ITEC 81B</span>
+                                <img src="https://randomuser.me/api/portraits/men/7.jpg" alt="Profile">
+                                <span class="menu">&#8942;</span>
+                            </div>
+                            <div class="card-body">
+                                <h3>Daniel Lim</h3>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 8 -->
+                        <div class="card">
+                            <div class="card-header purple">
+                                <span>COMP2</span>
+                                <img src="https://randomuser.me/api/portraits/women/8.jpg" alt="Profile">
+                                <span class="menu">&#8942;</span>
+                            </div>
+                            <div class="card-body">
+                                <h3>Emma Villanueva</h3>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 9 -->
+                        <div class="card">
+                            <div class="card-header yellow">
+                                <span>COMPROG3</span>
+                                <img src="https://randomuser.me/api/portraits/men/9.jpg" alt="Profile">
+                                <span class="menu">&#8942;</span>
+                            </div>
+                            <div class="card-body">
+                                <h3>Leo Navarro</h3>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 10 -->
+                        <div class="card">
+                            <div class="card-header red">
+                                <span>DBMS</span>
+                                <img src="https://randomuser.me/api/portraits/women/10.jpg" alt="Profile">
+                                <span class="menu">&#8942;</span>
+                            </div>
+                            <div class="card-body">
+                                <h3>Clara Mendoza</h3>
+                                <p>Teacher</p>
+                            </div>
+                        </div>
+
+                        <!-- Remaining cards 11-20 -->
+                        <!-- You can copy-paste the rest in the same pattern -->
+                    </div>
+                </a>
+            </div>
+
+        </main>
+    </div>
+</body>
+</html>

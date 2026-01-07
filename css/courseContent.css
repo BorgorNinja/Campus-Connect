@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f4f7f9;
+    color: #333;
+}
+
+/* ===== Container ===== */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+    width: 240px;
+    background: #fff;
+    border-right: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+}
+
+.logo {
+    padding: 0 20px 40px;
+    text-align: center;
+}
+
+.logo img {
+    width: 150px;
+}
+
+.sidebar nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar nav ul li {
+    padding: 15px 25px;
+    cursor: pointer;
+    transition: background 0.3s;
+    border-radius: 6px;
+    margin: 5px 10px;
+}
+
+.sidebar nav ul li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.sidebar nav ul li.active {
+    background: #4a148c;
+    color: #fff;
+}
+
+.logout {
+    margin-top: auto;
+    padding: 20px 25px;
+    border-top: 1px solid #eee;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.logout:hover {
+    background-color: #4a148c;
+    color: #fff;
+}
+
+
+.top-nav {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+    box-shadow: 0 6.4px 14.4px 0 rgb(0 0 0 / 13%), 0 1.2px 3.6px 0 rgb(0 0 0 / 11%);
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-profile img{
+    width: 80px;
+}
+
+.user-info p {
+    font-size: 12px;
+    text-align: right;
+}
+
+.main-content{
+    width: 100%;
+}
+
+/* ===== Container Content ===== */
+.containercontent {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ===== Course Header ===== */
+.course-header {
+    font-size: 28px;
+    font-weight: 600;
+    color: #1a1a1a;
+    padding: 15px 20px;
+    border-left: 5px solid #4a148c; /* Purple accent */
+    background-color: #f0f0f0;
+    border-radius: 5px;
+}
+
+/* ===== Announcement ===== */
+.announcement {
+    display: flex;
+    gap: 15px;
+    background-color: #fff8e1;
+    padding: 15px 20px;
+    border-left: 5px solid #ffb300; /* Yellow accent */
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.announcement-avatar {
+    width: 50px;
+    height: 50px;
+    background-color: #ffb300;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 20px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.announcement-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.announcement-content strong {
+    font-weight: 600;
+    color: #333;
+}
+
+.announcement-content .date {
+    color: #777;
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+.announcement-content p {
+    margin-top: 5px;
+    color: #444;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* ===== Cards ===== */
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.card-header small {
+    font-size: 12px;
+    color: #777;
+    text-transform: uppercase;
+}
+
+.card-header.quiz h3 {
+    margin-top: 5px;
+    color: #1e88e5; /* Blue for quiz */
+    font-size: 18px;
+}
+
+.card-header.assignment h3 {
+    margin-top: 5px;
+    color: #43a047; /* Green for assignment */
+    font-size: 18px;
+}
+
+.card-body {
+    padding: 15px 20px;
+    font-size: 15px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.card-footer {
+    padding: 15px 20px;
+    display: flex;
+    justify-content: flex-end;
+    border-top: 1px solid #eee;
+}
+
+/* ===== Button ===== */
+.btn {
+    background-color: #4a148c;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background-color: #6a1b9a;
+}
