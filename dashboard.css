@@ -1,0 +1,233 @@
+/* --- CSS Variables --- */
+/* --- CSS Variables --- */
+:root {
+    /* Backgrounds */
+    --sidebar-bg: #ffffff; 
+    --sidebar-hover: #f3f4f6;
+    --body-bg: #f9fafb;
+    --card-bg: #ffffff;
+
+    /* Text Colors - MUST BE DARK FOR LIGHT MODE */
+    --text-main: #1f2937;    /* Deep Charcoal */
+    --text-dim: #6b7280;     /* Gray */
+    --header-text: #111827;  /* Near Black */
+    --sub-text: #4b5563;     /* Muted Gray */
+    --nav-text: #374151;     /* Nav Link color */
+    
+    --accent-color: #0891b2; /* Cyan-Blue for contrast */
+}
+
+body.dark-theme {
+    --sidebar-bg: #1a1c23;
+    --sidebar-hover: #2d313d;
+    --body-bg: #111827;
+    --card-bg: #1f2937;
+
+    /* Text Colors - MUST BE LIGHT FOR DARK MODE */
+    --text-main: #ffffff;
+    --text-dim: #9ca3af;
+    --header-text: #ffffff;
+    --sub-text: #d1d5db;
+    --nav-text: #9ca3af;
+    
+    --accent-color: cyan;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--body-bg);
+    transition: background-color 0.3s ease;
+}
+
+.dashboard-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* --- Sidebar --- */
+.dashboard-sidebar {
+    width: 260px;
+    background-color: var(--sidebar-bg); /* Now reactive */
+    color: var(--text-main);              /* Now reactive */
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    box-shadow: 4px 0px 10px rgba(0, 0, 0, 0.05); /* Softer shadow for light mode */
+    z-index: 10;
+    transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition */
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: var(--accent-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--nav-text); /* Use the reactive variable */
+    padding: 12px 16px;
+    display: block;
+    border-radius: 8px;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.nav-link:hover {
+    background-color: var(--sidebar-hover);
+    color: var(--text-main);
+    transform: translateX(5px);
+}
+
+.nav-link.active {
+    background-color: var(--accent-color);
+    color: #000;
+    font-weight: bold;
+}
+
+/* --- Main Content Area --- */
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.top-header {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 40px;
+}
+
+.theme-toggle {
+    background: var(--sidebar-bg);
+    color: var(--text-main);
+    border: 2px solid var(--accent-color);
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+    margin-top: 30%;
+
+}
+
+.theme-toggle:active { transform: scale(0.95); }
+
+.content-body { 
+    padding: 0 40px 40px 40px; 
+    margin-top: 10px;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.6s ease-out;
+    transition: background-color 0.3s ease;
+}
+
+h1 { color: var(--header-text); margin-top: 0; }
+p { color: var(--sub-text); }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+.logout-toggle {
+    background: var(--sidebar-bg);
+    color: red;
+    border: 2px solid var(--accent-color);
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+    margin-top: 120%;
+}
+
+.title-logo {
+    width: 250px; 
+    height: auto;
+    margin-bottom: 20px;
+    display: block;
+    transition: filter 0.3s ease;
+}
+
+/* Return to normal white in dark mode */
+body.dark-theme .title-logo {
+    filter: invert(0) brightness(1);
+}
+
+.top-nav {
+    background-color: var(--card-bg); /* White in light mode, Dark in dark mode */
+    padding: 12px 30px;
+    display: flex;
+    justify-content: flex-end; /* Pushes profile to the right */
+    align-items: center;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    transition: background-color 0.3s ease;
+    margin-left: 0.3%;
+    border-radius: 10px;
+}
+
+/* Remove that margin-left: 80% you had earlier */
+.user-profile-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-circle {
+    width: 38px;
+    height: 38px;
+    background-color: var(--accent-color);
+    color: #000; /* Initials black on cyan */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+}
+
+
+
+/* Ensure visibility in Dark Mode */
+body.dark-theme .profile-circle {
+    background-color: var(--sidebar-hover);
+    color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.user-info-text {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+
+.full-name {
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--header-text);
+}
+
+.email-subtext {
+    font-size: 0.75rem;
+    color: var(--sub-text);
+}
