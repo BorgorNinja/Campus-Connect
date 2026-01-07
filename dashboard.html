@@ -48,8 +48,58 @@
                             </div>
                         </div>
                     </header>
-                </main>
-        </div>
 
+                    <section class="content-body">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <h3>1240</h3>
+                            <p>Students</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>82</h3>
+                            <p>Professors</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>120</h3>
+                            <p>Courses</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>8604</h3>
+                            <p>Messages</p>
+                        </div>
+                    </div>
+                
+                    <div class="charts-main-grid">
+                        <div class="card chart-container">
+                            <h4>Enrollment Trends</h4>
+                            <canvas id="enrollmentChart"></canvas>
+                        </div>
+                        <div class="card chart-container">
+                            <h4>Weekly Activity</h4>
+                            <canvas id="activityChart"></canvas>
+                        </div>
+                        <div class="card chart-container">
+                            <h4>Course Completion Rates</h4>
+                            <canvas id="completionChart"></canvas>
+                        </div>
+                        <div class="card chart-container">
+                            <h4>Department Distribution</h4>
+                            <canvas id="deptChart"></canvas>
+                        </div>
+                    </div>
+                
+                    <div class="bottom-grid">
+                        <div class="card activity-feed">
+                            <h4>Recent Activity</h4>
+                            </div>
+                        <div class="card announcements-list">
+                            <h4>Announcements</h4>
+                            </div>
+                    </div>
+                </section>
+                </main>
+                <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                <script src="script.js"></script>
+        </div>
     </body>
 </html>
